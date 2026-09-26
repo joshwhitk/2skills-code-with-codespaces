@@ -11,6 +11,13 @@
 
 # Code with GitHub Codespaces and Visual Studio Code
 
+## Repository guide — 2026-09-27
+
+A second personal copy of the GitHub Codespaces/Visual Studio Code learning course.
+
+- This overlaps with skills-code-with-codespaces as training material. Both histories are retained so completed exercises are not discarded.
+- The original course instructions and sample index.html remain the useful starting points.
+
 _Develop code using GitHub Codespaces and Visual Studio Code!_
 
 </header>
